@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kairosからのご提案｜坂上0125様 Webデザイナー募集について</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@400;700;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest-deep:#0D3B2E;
+    --forest-mid:#1B7A5A;
+    --sprout:#74C69D;
+    --purple:#7B5EA7;
+    --base:#F5F7F1;
+    --ink:#22281F;
+    --paper:#FFFFFF;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Noto Sans JP',sans-serif;
+    color:var(--ink);
+    background:var(--base);
+    line-height:1.8;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.brand{
+    font-family:'M PLUS Rounded 1c',sans-serif;
+  }
+  a{color:inherit;}
+  img{max-width:100%;}
+
+  /* ===== HERO ===== */
+  .hero{
+    position:relative;
+    min-height:100vh;
+    background:linear-gradient(135deg,var(--forest-deep) 0%, var(--forest-mid) 65%, #2C8F6A 100%);
+    color:var(--base);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:6rem 1.5rem 4rem;
+    overflow:hidden;
+  }
+  .rings{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    opacity:.35;
+  }
+  .rings span{
+    position:absolute;
+    border-radius:50%;
+    border:1px solid rgba(245,247,241,.25);
+  }
+  .rings .r1{width:180px;height:180px;top:-40px;left:-60px;}
+  .rings .r2{width:340px;height:340px;top:10%;left:60%;}
+  .rings .r3{width:520px;height:520px;bottom:-180px;left:-120px;}
+  .rings .r4{width:260px;height:260px;bottom:5%;right:-60px;}
+
+  .sprout-mark{
+    position:relative;
+    width:90px;height:90px;
+    margin-bottom:1.6rem;
+    z-index:2;
+  }
+  .sprout-mark .leaf{
+    position:absolute;
+    width:60px;height:60px;
+    background:var(--sprout);
+    top:15px;
+  }
+  .sprout-mark .leaf.left{
+    left:0;
+    border-radius:0 100% 0 100%;
+    transform:rotate(10deg);
+  }
+  .sprout-mark .leaf.right{
+    left:28px;
+    background:var(--purple);
+    border-radius:100% 0 100% 0;
+    transform:rotate(-8deg);
+    opacity:.9;
+  }
+  .sprout-mark .stem{
+    position:absolute;
+    width:6px;height:36px;
+    background:var(--base);
+    left:42px;
+    bottom:0;
+    border-radius:4px;
+  }
+
+  .eyebrow{
+    letter-spacing:.15em;
+    font-size:.85rem;
+    padding:.4rem 1.1rem;
+    border:1px solid rgba(245,247,241,.5);
+    border-radius:999px;
+    display:inline-block;
+    margin-bottom:1.6rem;
+    z-index:2;
+  }
+  .hero h1{
+    font-size:clamp(2rem,5.4vw,3.4rem);
+    font-weight:800;
+    z-index:2;
+    max-width:900px;
+    line-height:1.5;
+  }
+  .hero h1 .accent{
+    color:var(--sprout);
+  }
+  .hero p.lead{
+    z-index:2;
+    margin-top:1.6rem;
+    font-size:1.05rem;
+    max-width:620px;
+    color:rgba(245,247,241,.9);
+  }
+  .hero .from{
+    z-index:2;
+    margin-top:2.4rem;
+    font-size:.95rem;
+    color:rgba(245,247,241,.75);
+  }
+  .scroll-cue{
+    z-index:2;
+    margin-top:2.6rem;
+    font-size:.8rem;
+    letter-spacing:.2em;
+    color:rgba(245,247,241,.6);
+  }
+
+  /* ===== SECTION COMMON ===== */
+  section{
+    padding:5.5rem 1.5rem;
+  }
+  .container{
+    max-width:1040px;
+    margin:0 auto;
+  }
+  .section-tag{
+    display:inline-block;
+    font-size:.8rem;
+    letter-spacing:.15em;
+    color:var(--forest-mid);
+    font-weight:700;
+    margin-bottom:.8rem;
+  }
+  .section-title{
+    font-size:clamp(1.5rem,3.2vw,2.1rem);
+    font-weight:800;
+    color:var(--forest-deep);
+    margin-bottom:1.6rem;
+    line-height:1.6;
+  }
+
+  /* ===== UNDERSTANDING ===== */
+  .understand{
+    background:var(--paper);
+    position:relative;
+  }
+  .understand .container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:3rem;
+    align-items:center;
+  }
+  .understand-visual{
+    position:relative;
+    height:280px;
+  }
+  .ring-orbit{
+    position:absolute;
+    border:2px dashed rgba(123,94,167,.3);
+    border-radius:50%;
+  }
+  .ring-orbit.o1{width:220px;height:220px;top:20px;left:20px;}
+  .ring-orbit.o2{width:150px;height:150px;top:55px;left:55px;border-color:rgba(27,122,90,.35);}
+  .dot{
+    position:absolute;
+    width:16px;height:16px;
+    border-radius:50%;
+    background:var(--sprout);
+  }
+  .dot.d1{top:14px;left:130px;}
+  .dot.d2{top:230px;left:60px;background:var(--purple);}
+  .dot.d3{top:120px;left:250px;background:var(--forest-mid);}
+  .understand-text p{
+    margin-bottom:1.1rem;
+    color:#3A423D;
+  }
+  .understand-text .quote{
+    font-weight:700;
+    color:var(--forest-deep);
+    border-left:4px solid var(--sprout);
+    padding-left:1rem;
+    margin:1.6rem 0;
+  }
+
+  /* ===== VALUE CARDS ===== */
+  .value{
+    background:linear-gradient(180deg,var(--base) 0%,#EDF2E8 100%);
+  }
+  .value-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:1.6rem;
+    margin-top:2.4rem;
+  }
+  .value-card{
+    background:var(--paper);
+    border-radius:18px;
+    padding:2rem 1.6rem;
+    box-shadow:0 8px 24px rgba(13,59,46,.06);
+    position:relative;
+    border:1px solid rgba(13,59,46,.06);
+  }
+  .value-card .num{
+    font-family:'M PLUS Rounded 1c',sans-serif;
+    font-size:2rem;
+    font-weight:800;
+    color:var(--sprout);
+    opacity:.7;
+    margin-bottom:.6rem;
+  }
+  .value-card h3{
+    font-size:1.05rem;
+    color:var(--forest-deep);
+    margin-bottom:.7rem;
+    font-weight:700;
+  }
+  .value-card p{
+    font-size:.92rem;
+    color:#4A524C;
+  }
+  .value-card.wide{
+    grid-column:span 1;
+  }
+
+  /* ===== FLOW ===== */
+  .flow{
+    background:var(--forest-deep);
+    color:var(--base);
+  }
+  .flow .section-tag{color:var(--sprout);}
+  .flow .section-title{color:var(--base);}
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:1.4rem;
+    margin-top:2.6rem;
+    position:relative;
+  }
+  .step{
+    background:rgba(245,247,241,.06);
+    border:1px solid rgba(245,247,241,.15);
+    border-radius:16px;
+    padding:1.8rem 1.3rem;
+    position:relative;
+  }
+  .step .step-no{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:38px;height:38px;
+    border-radius:50%;
+    background:var(--sprout);
+    color:var(--forest-deep);
+    font-weight:800;
+    font-family:'M PLUS Rounded 1c',sans-serif;
+    margin-bottom:1rem;
+  }
+  .step h3{
+    font-size:1rem;
+    margin-bottom:.5rem;
+  }
+  .step p{
+    font-size:.88rem;
+    color:rgba(245,247,241,.8);
+  }
+  .step .when{
+    display:block;
+    margin-top:.8rem;
+    font-size:.78rem;
+    letter-spacing:.05em;
+    color:var(--sprout);
+  }
+
+  /* ===== CLOSING ===== */
+  .closing{
+    background:radial-gradient(circle at 30% 20%,#2C8F6A 0%,var(--forest-mid) 45%,var(--forest-deep) 100%);
+    color:var(--base);
+    text-align:center;
+    position:relative;
+    overflow:hidden;
+  }
+  .closing::before{
+    content:"";
+    position:absolute;
+    width:600px;height:600px;
+    border-radius:50%;
+    background:rgba(123,94,167,.15);
+    top:-250px;right:-200px;
+  }
+  .closing .container{position:relative;z-index:1;}
+  .closing h2{
+    font-size:clamp(1.6rem,4vw,2.4rem);
+    font-weight:800;
+    margin-bottom:1.2rem;
+  }
+  .closing p{
+    max-width:560px;
+    margin:0 auto 2.2rem;
+    color:rgba(245,247,241,.88);
+  }
+  .cta-btn{
+    display:inline-block;
+    background:var(--sprout);
+    color:var(--forest-deep);
+    font-weight:800;
+    padding:1rem 2.6rem;
+    border-radius:999px;
+    text-decoration:none;
+    font-size:1rem;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);
+    transition:transform .2s ease;
+  }
+  .cta-btn:hover{transform:translateY(-3px);}
+  .closing .note{
+    margin-top:2rem;
+    font-size:.82rem;
+    color:rgba(245,247,241,.6);
+  }
+
+  footer{
+    background:var(--forest-deep);
+    color:rgba(245,247,241,.5);
+    text-align:center;
+    padding:1.6rem;
+    font-size:.78rem;
+  }
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:860px){
+    .understand .container{grid-template-columns:1fr;}
+    .understand-visual{height:220px;order:2;}
+    .value-grid{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width:520px){
+    .hero{padding-top:5rem;}
+    .value-grid{grid-template-columns:1fr;}
+    .steps{grid-template-columns:1fr;}
+    section{padding:4rem 1.2rem;}
+  }
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="rings">
+    <span class="r1"></span>
+    <span class="r2"></span>
+    <span class="r3"></span>
+    <span class="r4"></span>
+  </div>
+
+  <div class="sprout-mark">
+    <div class="stem"></div>
+    <div class="leaf left"></div>
+    <div class="leaf right"></div>
+  </div>
+
+  <span class="eyebrow">PROPOSAL FROM KAIROS</span>
+  <h1>一枚のデザインを、<br><span class="accent">続いていく関係</span>に。</h1>
+  <p class="lead">
+    坂上0125様が募集されている「継続的に一緒に歩めるWebデザイナー」というお話に、
+    Web制作・システム開発チーム Kairos として提案させていただきます。
+  </p>
+  <p class="from">— Kairos（Web制作・システム開発チーム）からのご提案 —</p>
+  <div class="scroll-cue">SCROLL ▽</div>
+</section>
+
+<section class="understand">
+  <div class="container">
+    <div class="understand-visual">
+      <div class="ring-orbit o1"></div>
+      <div class="ring-orbit o2"></div>
+      <div class="dot d1"></div>
+      <div class="dot d2"></div>
+      <div class="dot d3"></div>
+    </div>
+    <div class="understand-text">
+      <span class="section-tag">ABOUT THIS PROJECT</span>
+      <h2 class="section-title">単発の作業ではなく、<br>“育ち続ける関係”を探している。</h2>
+      <p>
+        今回の募集を拝見し、坂上0125様が求めていらっしゃるのは、単に「デザインが作れる人」
+        ではなく、未経験からでも安心して積み上げていける、長く付き合える3名のパートナーだと
+        理解しています。
+      </p>
+      <p class="quote">
+        「一度きりの依頼」ではなく、「何度でも頼れる関係」をつくること。
+      </p>
+      <p>
+        だからこそ私たちは、単発の受注者としてではなく、坂上様のプロジェクトを一緒に
+        育てていくチームとして名乗りを上げたいと考えています。未経験メンバーが安心して
+        伸びていける体制と、継続案件にふさわしい安定した品質。この両立が、Kairosの得意
+        とするところです。
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="value">
+  <div class="container">
+    <span class="section-tag">WHAT KAIROS CAN OFFER</span>
+    <h2 class="section-title">Kairosが提供できる価値</h2>
+    <div class="value-grid">
+      <div class="value-card">
+        <div class="num">01</div>
+        <h3>未経験でも安心のチーム体制</h3>
+        <p>ディレクターが並走し、はじめての案件でも迷わず進められるようサポートします。個人の頑張りに依存しない仕組みで品質を保ちます。</p>
+      </div>
+      <div class="value-card">
+        <div class="num">02</div>
+        <h3>継続を前提にした制作基盤</h3>
+        <p>案件ごとに使い回せるガイドライン・デザインテンプレートを整備し、2件目・3件目の依頼をよりスムーズに、より速くお届けします。</p>
+      </div>
+      <div class="value-card">
+        <div class="num">03</div>
+        <h3>丁寧なコミュニケーション設計</h3>
+        <p>チャットでの進行報告・確認事項をフォーマット化し、「何をどこまでやったか」が常に見える状態を保ちます。</p>
+      </div>
+      <div class="value-card">
+        <div class="num">04</div>
+        <h3>育成を前提にしたフィードバック</h3>
+        <p>成果物の修正だけでなく、「なぜそうするのか」まで伝える振り返りを行い、案件を重ねるごとにチーム全体の質が上がる仕組みを作ります。</p>
+      </div>
+      <div class="value-card">
+        <div class="num">05</div>
+        <h3>3名体制だからできる柔軟な稼働</h3>
+        <p>忙しい時期は分担、繁忙が重なった時は相互カバー。3名募集という坂上様の設計そのものが活きる稼働調整をご提案します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="flow">
+  <div class="container">
+    <span class="section-tag">HOW WE START</span>
+    <h2 class="section-title">はじめ方・進め方のイメージ</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-no">1</div>
+        <h3>ヒアリング・顔合わせ</h3>
+        <p>制作の方向性、ご希望のトーン、今後の案件の流れなどをお伺いします。</p>
+        <span class="when">目安：1週目</span>
+      </div>
+      <div class="step">
+        <div class="step-no">2</div>
+        <h3>トライアル制作</h3>
+        <p>小さめの案件から着手し、進め方・レビューの相性を確認していただきます。</p>
+        <span class="when">目安：2〜3週目</span>
+      </div>
+      <div class="step">
+        <div class="step-no">3</div>
+        <h3>継続パートナー契約</h3>
+        <p>ご安心いただけたら、継続的な制作パートナーとして関係を継続していきます。</p>
+        <span class="when">目安：1ヶ月〜</span>
+      </div>
+      <div class="step">
+        <div class="step-no">4</div>
+        <h3>定例の振り返り</h3>
+        <p>案件を重ねるごとに、品質・スピード・コミュニケーションを一緒に改善していきます。</p>
+        <span class="when">継続的に実施</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="container">
+    <h2>まずは一度、お話しませんか？</h2>
+    <p>
+      未経験からでも育っていける環境と、継続案件にふさわしい安定感。
+      その両方を大切にしたいという想いに、Kairosは本気で応えたいと考えています。
+    </p>
+    <a href="#" class="cta-btn">Kairosに相談する</a>
+    <p class="note">Web制作・システム開発チーム Kairos ｜ 坂上0125様の募集への提案として作成</p>
+  </div>
+</section>
+
+<footer>
+  © Kairos — Web制作・システム開発チーム
+</footer>
+
+</body>
+</html>
